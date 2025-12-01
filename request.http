@@ -1,0 +1,59 @@
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{    
+    "username" : "hoangle05",
+    "password" : "hoangle123"    
+}
+
+###
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{    
+    "username" : "hoangle03",
+    "password" : "hoangle123"    
+}
+
+###
+POST http://localhost:3000/api/post
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mjk2NGEyM2IwZjZmZWMxNzMwYTlmNiIsImlhdCI6MTc2NDU4NjUzOX0.tcDwZhDk_ULiVh7pijIEN0rrrNzkSfqqQzjme528dnQ
+
+{    
+    "content" : "Bài viết này của hoangle03 tạo để test comment",
+    "author" : "hoangle03"    
+}
+
+###
+GET http://localhost:3000/api/post/all
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MmQ0MzE2YWYwZTRiN2ZhZjc1YjcyNCIsImlhdCI6MTc2NDU3NTE1NX0.P_kDa_aXNtOaZ87TOgMi_nh1QkFGilpQf3zM3a_TePY
+
+###
+GET http://localhost:3000/api/post/692d47f47f52f56ed817a1b6vvv
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MmQ0MzE2YWYwZTRiN2ZhZjc1YjcyNCIsImlhdCI6MTc2NDU3NTE1NX0.P_kDa_aXNtOaZ87TOgMi_nh1QkFGilpQf3zM3a_TePY
+
+###
+PUT http://localhost:3000/api/post/692d6e39e060148f91b001d1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mjk2NGEyM2IwZjZmZWMxNzMwYTlmNiIsImlhdCI6MTc2NDU4NTExNH0.jezFvAA1cI1Sve6NQ9ofTe9_8inaWob0YtQWE_fJbjg
+
+{
+    "content" : "Tôi là hoangle03 muốn sửa bài của hoangle03 đó nha lần 1 ?"
+}
+
+###
+DELETE http://localhost:3000/api/post/692d7264638fe1ad2b555ab5
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mjk2NGEyM2IwZjZmZWMxNzMwYTlmNiIsImlhdCI6MTc2NDU4NjI4NX0.yXnWpJSSxWOcrysEj08SlI0S32UzSqMG-Aiz_Le6dVM
+
+###
+PATCH http://localhost:3000/api/post/692d751b2108799bae1cda44
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mjk2NGEyM2IwZjZmZWMxNzMwYTlmNiIsImlhdCI6MTc2NDU4NjI4NX0.yXnWpJSSxWOcrysEj08SlI0S32UzSqMG-Aiz_Le6dVM
+
+{
+    "comment" : "ai đẹp chai nhất 1"
+}
